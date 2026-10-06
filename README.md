@@ -1,2 +1,3 @@
 # Phylogenetic-GAN
-phylogenetic guided gan generator (generates feature vectors)
+
+A Phylogenetic Guided Conditional GAN to Generate Malware
