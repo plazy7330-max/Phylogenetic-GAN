@@ -66,5 +66,6 @@ Consider multiple training sets:
 Generic GAN: original samples plus synthetic samples from a GAN without any conditioning (baseline augmentation).
 Family-only GAN: GAN conditioned only on family, not cluster.
 Hierarchical (family + cluster) GAN: your full phylogeny-conditioned GAN.
-
+below link properly explains how our project works
+https://chatgpt.com/c/45db6926-fd70-8325-a844-d8c028e12b38
 
